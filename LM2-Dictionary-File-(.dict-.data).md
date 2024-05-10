@@ -61,7 +61,7 @@ These are the actual files which were packed into the dictionary.
 | -0x00 | 4 | UInt32| Magic. Always 0x2001301 |
 | -0x04 | 4 | UInt32| Chunk Header Size. Usually 8 and points to magic identifier. |
 | -0x08 | 4 | UInt32| Chunk Header Offset. |
-| -0x0C | 2 | UInt16| Chunk Type.|
+| -0x0C | 2 | UInt16| Chunk File Type.|
 | -0x0E | 2 | UInt16| Flags. |
 | -0x10 | 4 | UInt32| Sub chunk count or size of chunk data depending on flag. |
 | -0x14 | 4 | UInt32| Chunk start index or chunk data offset depending on flag. |
@@ -74,7 +74,7 @@ Next is the sub chunks which contain the main data.
 
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
-| -0x00 | 2 | UInt16 | Chunk Type. |
+| -0x00 | 2 | UInt16 | Chunk Data Type. |
 | -0x02 | 2 | UInt16 | Flags. |
 | -0x04 | 4 | UInt32| Chunk Size. |
 | -0x08 | 4 | UInt32| Chunk Offset. |
@@ -89,3 +89,62 @@ The flags value determines which block to index to.
 | 12 | 3 | The block to read the file data from .dict |
 | 15 | 1 | If chunk has children or not. Uses the size for count, offset for chunk index. |
 
+### Chunk File Type
+
+| Value | Type |
+| --- | --- |
+| -0x10| Room format that stores bounding box, transformation, and room name hash used to filter scene objects. |
+| -0x20| Texture Bundles (hash list of grouped textures) |
+| -0x21| Models Bundles (hash list of grouped models) |
+| -0x30| Cutscene NLB File |
+| -0x31| Config File (.txt)|
+| -0x1200| Video File (MPEG) |
+| -0x1302| Animation Bundles (hash list of grouped animations) |
+| -0x3000| Audio Banks (.bnk)|
+| -0x5000 | Script File |
+| -0x6500 | Game Object Script Table. Determines which script functions to load map objects in. |
+| -0x6510| Game Object that stores actor component and params which are later set by scripts by levels. Stored in init.dict |
+| -0xB400 | Shader File |
+| -0xB500 | Texture File |
+| -0xB000 | Model File |
+| -0xC107| Static Map Collision |
+| -0xC300| Hitboxes |
+| -0xD000| Hitboxes (attached to bones) |
+| -0x7000| Animation File |
+| -0x7010| Font File |
+| -0x7020| Message File |
+| -0x7020| Skeleton |
+
+### Chunk Data Type
+| -0x1200| Cutscene NLB|
+| -0xA251| AudioData1|
+| -0xA252| AudioData2|
+| -0xA253| AudioData3|
+| -0xA254| AudioData4|
+| -0xB400| Shader Data|
+| -0xB501| Texture Header|
+| -0xB502| Texture Data|
+| -0xB001| Model 4x4 Matrix |
+| -0xB002| Model Header (mesh count and model hash name) |
+| -0xB003| Mesh Data| 
+| -0xB004| Vertex Data Buffer Pointers | 
+| -0xB005| Vertex/Index Buffer Data | 
+| -0xB006| Material Data | 
+| -0xB007| Material Param Table | 
+| -0xB008| Bounding Radius | 
+| -0xB009| Bounding Box| 
+| -0xB100| Mesh Skinning Controller| 
+| -0xB101| Skin Bind Model Assign (model name hash to skin/rig) | 
+| -0xB102| 4x4 matrices used just for skinning. | 
+| -0xB103| Skin hash list for remapping vertex bones to rigged bones. | 
+| -0x5011| Script Hash Bundle. | 
+| -0x5012| Script Data. | 
+| -0x5013| Script Header. | 
+| -0x5014| Script Function Table. | 
+| -0x5015| Script String Hashes. | 
+| -0x7101| Skeleton Header. |
+| -0x7102| Skeleton Bone Data. |
+| -0x7103| Skeleton Bone Transform (quat + translation). |
+| -0x7104| Skeleton Index List. |
+| -0x7105| Skeleton Name Hash List. |
+| -0x7106| Skeleton Parenting indices (shorts). |
