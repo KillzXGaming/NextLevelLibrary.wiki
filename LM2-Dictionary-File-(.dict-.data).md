@@ -163,7 +163,6 @@ The flags value determines which block to index to.
 | -0x7104| Skeleton Index List. |
 | -0x7105| Skeleton Name Hash List. |
 | -0x7106| Skeleton Parenting indices (shorts). |
-
 | -0x6500| Game Object Database. |
 | -0x6501| Game Object List. |
 | -0x6502| Game Object Script Hashes + Index. |
