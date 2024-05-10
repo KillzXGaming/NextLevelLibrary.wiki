@@ -44,14 +44,17 @@ A block loads data in an optionally compressed zlib block of data.
 | Byte | Unknown Flag. Set to 1 if block is used. |
 
 
-
 That is all for .dict file itself. 
+
+### Chunk Table
 
 To get the file data, you read the block and use the one with the chunk table flag.
 
 First it loops though entries with the magic 0x2001301.
 Inside these chunks usually contain a identifier and a hash for the object. 
 These are the actual files which were packed into the dictionary.
+
+### Chunk File
 
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
@@ -67,6 +70,8 @@ After the file chunk table, you need to seek back 2 bytes on the last entry.
 
 Next is the sub chunks which contain the main data.
 
+### Chunk Data
+
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
 | -0x00 | 2 | UInt16 | Chunk Type. |
@@ -75,6 +80,8 @@ Next is the sub chunks which contain the main data.
 | -0x08 | 4 | UInt32| Chunk Offset. |
 
 The flags value determines which block to index to. 
+
+### Chunk Flags
 
 | Bit Pos | Bit Length | Description |
 | --- | --- | --- |
