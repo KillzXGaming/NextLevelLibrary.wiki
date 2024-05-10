@@ -130,17 +130,23 @@ The flags value determines which block to index to.
 | -0xB502| Texture Data|
 | -0xB001| Model 4x4 Matrix |
 | -0xB002| Model Header (mesh count and model hash name) |
-| -0xB003| Mesh Data| 
-| -0xB004| Vertex Data Buffer Pointers | 
-| -0xB005| Vertex/Index Buffer Data | 
-| -0xB006| Material Data | 
-| -0xB007| Material Param Table | 
-| -0xB008| Bounding Radius | 
-| -0xB009| Bounding Box| 
-| -0xB100| Mesh Skinning Controller| 
-| -0xB101| Skin Bind Model Assign (model name hash to skin/rig) | 
-| -0xB102| 4x4 matrices used just for skinning | 
-| -0xB103| Skin hash list for remapping vertex bones to rigged bones | 
+| -0xB003| Model Mesh Data| 
+| -0xB004| Model Vertex Data Buffer Pointers | 
+| -0xB005| Model Vertex/Index Buffer Data | 
+| -0xB006| Model Material Data | 
+| -0xB007| Model Material Param Table | 
+| -0xB008| Model Bounding Radius | 
+| -0xB009| Model Bounding Box| 
+| -0xB100| Skinning Controller| 
+| -0xB101| Skinning Controller Bind Model Assign (model name hash to skin/rig) | 
+| -0xB102| Skinning Controller 4x4 Matrices | 
+| -0xB103| Skinning Controller Hash List (for remapping vertex bones to rigged bones) | 
+| -0x7101| Skeleton Header |
+| -0x7102| Skeleton Bone Data |
+| -0x7103| Skeleton Bone Transform (quat + translation) |
+| -0x7104| Skeleton Index List |
+| -0x7105| Skeleton Name Hash List |
+| -0x7106| Skeleton Parenting indices (shorts) |
 | -0xC100| Collision Data (has sub chunks with all the data) | 
 | -0xC101| Collision Header | 
 | -0xC102| Collision Search | 
@@ -157,12 +163,6 @@ The flags value determines which block to index to.
 | -0x5013| Script Header | 
 | -0x5014| Script Function Table | 
 | -0x5015| Script String Hashes | 
-| -0x7101| Skeleton Header |
-| -0x7102| Skeleton Bone Data |
-| -0x7103| Skeleton Bone Transform (quat + translation) |
-| -0x7104| Skeleton Index List |
-| -0x7105| Skeleton Name Hash List |
-| -0x7106| Skeleton Parenting indices (shorts) |
 | -0x6500| Game Object Database |
 | -0x6501| Game Object List |
 | -0x6502| Game Object Script Hashes + Index |
