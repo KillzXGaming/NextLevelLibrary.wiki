@@ -116,6 +116,10 @@ The flags value determines which block to index to.
 | -0x7020| Skeleton |
 
 ### Chunk Data Type
+
+
+| Value | Type |
+| --- | --- |
 | -0x1200| Cutscene NLB|
 | -0xA251| AudioData1|
 | -0xA252| AudioData2|
