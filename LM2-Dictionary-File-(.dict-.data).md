@@ -141,6 +141,17 @@ The flags value determines which block to index to.
 | -0xB101| Skin Bind Model Assign (model name hash to skin/rig) | 
 | -0xB102| 4x4 matrices used just for skinning. | 
 | -0xB103| Skin hash list for remapping vertex bones to rigged bones. | 
+| -0xC100| Collision Data (has sub chunks with all the data). | 
+| -0xC101| Collision Header. | 
+| -0xC102| Collision Search. | 
+| -0xC103| Collision Search Tri Indices. | 
+| -0xC110| Collision Vertex Positions. | 
+| -0xC111| Collision Tri Indices | 
+| -0xC112| Collision Tri Normals. | 
+| -0xC113| Collision Tri Normal Indices . | 
+| -0xC114| Collision Material Name Hashes. | 
+| -0xC115| Collision Material Indices. | 
+| -0xC116| Collision Property Indices. | 
 | -0x5011| Script Hash Bundle. | 
 | -0x5012| Script Data. | 
 | -0x5013| Script Header. | 
