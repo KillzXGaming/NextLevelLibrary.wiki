@@ -1,0 +1,1 @@
+These are the primary file formats used by LM2/LM3 which load data in the forms of chunks, or regions of data. The .data is ZLIB compressed and the .dict has info to read .data files.
