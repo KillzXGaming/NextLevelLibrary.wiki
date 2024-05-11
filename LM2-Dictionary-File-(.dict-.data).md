@@ -12,8 +12,8 @@ These are the primary file formats used by LM2/LM3 which load data in the forms 
 | -0x0C | 4 | Uint32 | Largest Block Size |
 | -0x10 | 1 | Byte | File Table Count. Typically 1 |
 | -0x11 | 1 | Byte | Padding |
-| -0x12 | 1 | Byte | External .data count. Multiple can be used for debug data. |
-| -0x13 | 1 | Byte | External file extension count. Should just use .data and sometimes .debug |
+| -0x12 | 1 | Byte | External .data count. Multiple can be used for debug data. Always 2 |
+| -0x13 | 1 | Byte | External file extension count. Should use .data and .debug. Always 2 |
 | -0x14 | 12 * COUNT | Data File References [External .data count] | 
 | -0x2C | 1 * COUNT | Byte [Block Count] | A byte per block with an unknown purpose. | 
 | -0x34 | 16 * COUNT | Blocks [Block Count] | A block list for getting data. |
