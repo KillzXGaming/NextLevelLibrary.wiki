@@ -18,6 +18,8 @@ These are the primary file formats used by LM2/LM3 which load data in the forms 
 | -0x2C | 1 * COUNT | Byte [Block Count] | A byte per block with an unknown purpose. | 
 | -0x34 | 16 * COUNT | Blocks [Block Count] | A block list for getting data. |
 
+At the end is a list of the 2 file extensions, .data and .debug.
+
 ## Data File Reference
 
 This section simply has info on external data files to use.
