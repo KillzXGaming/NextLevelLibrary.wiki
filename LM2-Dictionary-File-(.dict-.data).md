@@ -40,7 +40,7 @@ A block loads data in an optionally compressed zlib block of data.
 | Uint32 | Offset |
 | Uint32 | Decompressed Size |
 | Uint32 | Compressed Size (Zlib if compression in header is used) |
-| Byte | Usage type. 0x08 for [chunk table]((https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#chunk-table)), 0x80 for file data looked up from chunk table. |
+| Byte | Usage type. 0x08 for [chunk table](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#chunk-table), 0x80 for file data looked up from chunk table. |
 | Byte | Unknown Flag |
 | Byte | Index for what file extension to use. 0 typically is for .data, 1 for .debug. |
 | Byte | Unknown Flag. Set to 1 if block is used. |
