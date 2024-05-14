@@ -65,7 +65,7 @@ These are the actual files which were packed into the dictionary.
 | -0x04 | 4 | UInt32| Chunk Header Size. Usually 8 and points to magic identifier |
 | -0x08 | 4 | UInt32| Chunk Header Offset |
 | -0x0C | 2 | UInt16| [Chunk File Type](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#chunk-file-type)|
-| -0x0E | 2 | UInt16| Flags |
+| -0x0E | 2 | UInt16| [Flags](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#chunk-flags) |
 | -0x10 | 4 | UInt32| Sub chunk count or size of chunk data depending on flag. |
 | -0x14 | 4 | UInt32| Chunk start index or chunk data offset depending on flag. |
 
@@ -78,9 +78,9 @@ Next is the sub chunks which contain the main data.
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
 | -0x00 | 2 | UInt16 | [Chunk Data Type](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#chunk-data-type) |
-| -0x02 | 2 | UInt16 | Flags |
-| -0x04 | 4 | UInt32| Chunk Size |
-| -0x08 | 4 | UInt32| Chunk Offset |
+| -0x02 | 2 | UInt16 | [Flags](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#chunk-flags) |
+| -0x04 | 4 | UInt32| Sub chunk count or size of chunk data depending on flag. |
+| -0x08 | 4 | UInt32| Chunk start index or chunk data offset depending on flag. |
 
 The flags value determines which block to index to. 
 
