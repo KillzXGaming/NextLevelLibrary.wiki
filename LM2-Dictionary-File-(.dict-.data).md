@@ -89,7 +89,7 @@ The flags value determines which block to index to.
 | Bit Pos | Bit Length | Description |
 | --- | --- | --- |
 | 8 | 1 | Determines if chunk data is aligned by 16 bytes or not. |
-| 12 | 3 | The block to read the file data from .dict |
+| 12 | 3 | The index to the [block index list](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#file-table-reference) to read the file data from .dict |
 | 15 | 1 | If chunk has children or not. Uses the size for count, offset for chunk index. |
 
 ### Chunk File Type
