@@ -20,16 +20,17 @@ These are the primary file formats used by LM2/LM3 which load data in the forms 
 
 At the end is a list of the 2 zero terminated strings used for the file extensions of data, .data and .debug.
 
-## Data File Reference
+## File Table Reference
 
-This section simply has info on external data files to use.
+This section simply has indices so the file table to know what blocks to read.
+LM2 only has 2 of these, with the first one only being used.
+
 This struct is 12 bytes * External .data count
 
 | Type | Description |
 | --- | --- |
-| Uint32 | Hash. Either "Standard" or "Debug" |
-| Uint32 | Unknown 1 |
-| Uint32 | Unknown 2 |
+| Uint32 | Hash. Either "standard" or "debug" |
+| Byte[8] | Block indices. 2, 3, 4, 5, 0, 0, 0, 0 for normal/standard.|
 
 ## Block 
 
