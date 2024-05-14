@@ -10,7 +10,7 @@ These are the primary file formats used by LM2/LM3 which load data in the forms 
 | -0x07 | 1 | Byte | Padding |
 | -0x08 | 4 | Uint32 | Block Count |
 | -0x0C | 4 | Uint32 | Largest Block Size |
-| -0x10 | 1 | Byte | File Table Count. Typically 1 |
+| -0x10 | 1 | Byte | File Table Count. Typically 2 |
 | -0x11 | 1 | Byte | Padding |
 | -0x12 | 1 | Byte | File table reference count. Always 2 |
 | -0x13 | 1 | Byte | External file extension count. Should use .data and .debug. Always 2 |
