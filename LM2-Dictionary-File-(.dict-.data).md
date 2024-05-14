@@ -12,9 +12,9 @@ These are the primary file formats used by LM2/LM3 which load data in the forms 
 | -0x0C | 4 | Uint32 | Largest Block Size |
 | -0x10 | 1 | Byte | File Table Count. Typically 1 |
 | -0x11 | 1 | Byte | Padding |
-| -0x12 | 1 | Byte | External .data count. Multiple can be used for debug data. Always 2 |
+| -0x12 | 1 | Byte | File table reference count. Always 2 |
 | -0x13 | 1 | Byte | External file extension count. Should use .data and .debug. Always 2 |
-| -0x14 | 12 * COUNT | Data File References [External .data count] | [Data File References](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#data-file-reference) |
+| -0x14 | 12 * COUNT |File Table References [File table reference count] | [File Table References](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#file-table-reference) |
 | -0x2C | 1 * COUNT | Byte [Block Count] | A byte per block with an unknown purpose. | 
 | -0x34 | 16 * COUNT | Blocks [Block Count] | A [block](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#block) list for getting data. |
 
