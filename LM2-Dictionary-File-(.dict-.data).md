@@ -5,7 +5,7 @@ These are the primary file formats used by LM2/LM3 which load data in the forms 
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
 | -0x00 | 4 | Uint32 | Identifier. Always 0x5824F3A9 |
-| -0x04 | 2 | Uint16 | Flags with unknown purpose. Always 0x4001 |
+| -0x04 | 2 | Uint16 | Flags with unknown purpose. Always 0x0401 |
 | -0x06 | 1 | Byte | Compressed if 1, else 0 |
 | -0x07 | 1 | Byte | Padding |
 | -0x08 | 4 | Uint32 | Block Count |
