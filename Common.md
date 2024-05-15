@@ -1,6 +1,7 @@
 # Hash Calculate (Upper Case)
 
 C# code of converting a string to a uint32 nlg hash.
+This type is used by file names, game object properties/components.
 
 ```cs        
         uint CalculateHashStringCaseSensitive(string name)
@@ -23,6 +24,7 @@ C# code of converting a string to a uint32 nlg hash.
 # Hash Calculate (Not case sensitive)
 
 C# code of converting a string to a uint32 nlg hash.
+This type is used by materials, mesh names, and misc stuff.
 
 ```cs        
         uint CalculateHashString(string name)
