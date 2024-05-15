@@ -8,3 +8,18 @@ Sections:
 | -0x6502 | Uint32[SectionSize]  | List of script file hashes. |
 | -0x6503 | ScriptHashIndex[SectionSize / 8]  | List of script file hashes + index. |
 
+## Object
+
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x0 | 4 | Uint32 | Name hash |
+| -0x4 | 4 | Uint32 | Object type hash |
+| -0x8 | 4 | Uint32 | Script function hash to load object data |
+| -0xA | 4 | Uint32 | Script file index from 0x6502. |
+
+## ScriptHashIndex
+
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x0 | 4 | Uint32 | Name hash |
+| -0x4 | 4 | Uint32 | Index |
