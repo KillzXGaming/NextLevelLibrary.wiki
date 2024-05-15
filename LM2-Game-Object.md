@@ -1,4 +1,5 @@
 LM2 game objects are heavily controlled through the use of scripts and components (parameters/properties categorized into structs).
+
 These are bases from init.dict for eventually loading from map data.
 
 A game object is a file type which then has multiple sub data types.
