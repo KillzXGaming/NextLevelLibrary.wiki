@@ -31,10 +31,8 @@ C# code of converting a string to a uint32 nlg hash.
 
             int h = -1;
             for (int i = 0; i < data.Length; i++)
-            {
-                int c = (int)data[i];
-                h = (int)((h * 33 + c) & 0xFFFFFFFF);
-            }
+                h = (int)((h * 33 + (int)data[i]) & 0xFFFFFFFF);
+
             return (uint)h;
         }
 ```
