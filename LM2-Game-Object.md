@@ -14,8 +14,8 @@ A game object is a file type which then has multiple sub data types.
 
 ## Component Property
 
-| Offset| Size | Type | Desc |
-| --- | --- | --- |
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
 | -0x0 | 2 | Uint16 | Offset for the component/struct in the script data of a map. |
 | -0x2 | 2 | Uint16 | The index of the property. * 4 to get the property offset. |
 | -0x4 | 2 | Uint16 | Unknown index. |
