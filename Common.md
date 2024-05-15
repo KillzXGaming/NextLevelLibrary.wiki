@@ -17,7 +17,8 @@ C# code of converting a string to a uint32 nlg hash.
                 h = (int)((h * 33 + c) & 0xFFFFFFFF);
             }
             return (uint)h;
-        }```
+        }
+```
 
 # Hash Calculate (Not case sensitive)
 
@@ -35,4 +36,5 @@ C# code of converting a string to a uint32 nlg hash.
                 h = (int)((h * 33 + c) & 0xFFFFFFFF);
             }
             return (uint)h;
-        }```
+        }
+```
