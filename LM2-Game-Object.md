@@ -20,6 +20,50 @@ A game object is a file type which then has multiple sub data types.
 | -0x2 | 2 | Uint16 | The index of the property. * 4 to get the property offset. |
 | -0x4 | 2 | Uint16 | Unknown index. |
 
+## Known component/property list.
+
+Help me find more using this [case sensitive func](https://github.com/KillzXGaming/NextLevelLibrary/wiki/Common#hash-calculate-upper-case) [Full hash list](https://pastebin.com/tQmPKzPi)
+
+* COGPathEvent
+* COGTimer
+* COGAndOrLogic
+* COGRandomOutput
+* COGTransform
+* COGGameObjectSpawner
+* COGOccluderRectangle
+* COGTextMarker
+* cogAudio
+* COGCharacterModel
+* cogCharacterInfo
+* cogHealth
+* cogAttachments
+* COGSelectable
+* cogGamePhysicsCharacter
+* cogSuckable
+* COGTriggerAgent
+* cogEmitter
+* cogLootSpawner
+* cogInput
+* cogAttachable
+* cogSpawner
+* cogPropController
+* cogHaunted
+* COGLight
+* COGTriggerVolumeBox
+* cogExplosion
+* cogAttractor
+* COGTriggerVolumeSphere
+* cogExpire
+* cogDoor
+* cogGhostHidingSpot
+* cogBlinker
+* cogSpawnable
+* cogClothSimAnimation
+* cogPortal
+* cogGate
+* cogRoom
+* cogRoomState
+
 ## Known actor hash string list
 
 Help me find more using this [case sensitive func](https://github.com/KillzXGaming/NextLevelLibrary/wiki/Common#hash-calculate-upper-case) [Full hash list](https://pastebin.com/fQ3XTMAW)
@@ -411,47 +455,3 @@ Help me find more using this [case sensitive func](https://github.com/KillzXGami
 * WaterPuddle
 * WeldingMask
 * WeldingMaskNormalGhost
-
-## Known component/property list.
-
-Help me find more using this [case sensitive func](https://github.com/KillzXGaming/NextLevelLibrary/wiki/Common#hash-calculate-upper-case) [Full hash list](https://pastebin.com/tQmPKzPi)
-
-* COGPathEvent
-* COGTimer
-* COGAndOrLogic
-* COGRandomOutput
-* COGTransform
-* COGGameObjectSpawner
-* COGOccluderRectangle
-* COGTextMarker
-* cogAudio
-* COGCharacterModel
-* cogCharacterInfo
-* cogHealth
-* cogAttachments
-* COGSelectable
-* cogGamePhysicsCharacter
-* cogSuckable
-* COGTriggerAgent
-* cogEmitter
-* cogLootSpawner
-* cogInput
-* cogAttachable
-* cogSpawner
-* cogPropController
-* cogHaunted
-* COGLight
-* COGTriggerVolumeBox
-* cogExplosion
-* cogAttractor
-* COGTriggerVolumeSphere
-* cogExpire
-* cogDoor
-* cogGhostHidingSpot
-* cogBlinker
-* cogSpawnable
-* cogClothSimAnimation
-* cogPortal
-* cogGate
-* cogRoom
-* cogRoomState
