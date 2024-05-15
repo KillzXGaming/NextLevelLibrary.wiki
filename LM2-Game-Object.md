@@ -20,7 +20,9 @@ A game object is a file type which then has multiple sub data types.
 | -0x2 | 2 | Uint16 | The index of the property. * 4 to get the property offset. |
 | -0x4 | 2 | Uint16 | Unknown index. |
 
-## Known actor list
+## Known actor hash string list
+
+Help me find more using this [case sensitive func](https://github.com/KillzXGaming/NextLevelLibrary/wiki/Common#hash-calculate-upper-case) [Full hash list](https://pastebin.com/fQ3XTMAW)
 
 * Ambient_Iceboss_Planks
 * Ambient_Iceboss_Tablemesh
@@ -411,6 +413,8 @@ A game object is a file type which then has multiple sub data types.
 * WeldingMaskNormalGhost
 
 ## Known component/property list.
+
+Help me find more using this [case sensitive func](https://github.com/KillzXGaming/NextLevelLibrary/wiki/Common#hash-calculate-upper-case) [Full hash list](https://pastebin.com/tQmPKzPi)
 
 * COGPathEvent
 * COGTimer
