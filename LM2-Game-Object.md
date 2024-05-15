@@ -9,7 +9,7 @@ A game object is a file type which then has multiple sub data types.
 | -0x6513 | Uint32[SectionSize / 4] | Component hashes. Refer to this list on the currently known hash strings. |
 | -0x6514 | Uint32[SectionSize / 4] | Second hash list, same as the last section. |
 | -0x6515 | Uint32[SectionSize / 4] | Component Property Hashes |
-| -0x6516 | Uint32[SectionSize / 6] | Component Property List|
+| -0x6516 | Uint32[SectionSize / 6] | [Component Property List](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Game-Object#component-property)|
 | -0x6517 | Uint32 | Parent game object hash (uses all of the parent's data as a base). |
 
 ## Component Property
