@@ -115,7 +115,7 @@ The flags value determines which block to index to.
 | -0x7000| Animation File |
 | -0x7010| Font File |
 | -0x7020| Message File |
-| -0x7020| Skeleton |
+| -0x7100| Skeleton |
 
 ### Chunk Data Type
 
