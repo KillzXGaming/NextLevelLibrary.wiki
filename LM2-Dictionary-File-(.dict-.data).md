@@ -15,7 +15,7 @@ These are the primary file formats used by LM2/LM3 which load data in the forms 
 | -0x12 | 1 | Byte | [File table reference count](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#file-table-reference). Always 2 |
 | -0x13 | 1 | Byte | External file extension count. Should use .data and .debug. Always 2 |
 | -0x14 | 12 * COUNT |[File Table References](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#file-table-reference) [File table reference count] | [File Table References](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#file-table-reference) |
-| -0x2C | 4 * File table reference count * File table count ]| FileTableInfo[File table reference count * File table count ] |  | 
+| -0x2C | 4 * File table reference count * File table count ]| FileTableInfo[File table reference count * File table count ] | [File table info](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#file-table-info) | 
 | -0x34 | 16 * COUNT | [Blocks](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#block) [Block Count] | A [block](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#block) list for getting data. |
 
 At the end is a list of the 2 zero terminated strings used for the file extensions of data, .data and .debug.
