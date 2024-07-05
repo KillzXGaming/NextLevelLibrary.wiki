@@ -37,7 +37,7 @@ This struct is 12 bytes *  File table reference count
 This section contains information on the file table. The amount of files inside it, and the block the table is inside.
 There is one for every table reference (standard, debug). Some can have multiple like cutscene files.
 
-This struct is 8 bytes * File table reference count * File table count
+This struct is 4 bytes * File table reference count * File table count
 
 | Type | Description |
 | --- | --- |
