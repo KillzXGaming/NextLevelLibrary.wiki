@@ -61,27 +61,9 @@ That is all for .dict file itself.
 
 ### Chunk Table
 
-To get the file data, you read the block and use the one with the chunk table flag.
+The table is loaded based on the [table info section](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#file-table-info)
 
-First it loops though entries with the magic 0x2001301.
-Inside these chunks usually contain a identifier and a hash for the object. 
-These are the actual files which were packed into the dictionary.
-
-### Chunk File
-
-| Offset | Size | Type | Description |
-| --- | --- | --- | --- |
-| -0x00 | 4 | UInt32| Magic. Always 0x2001301 |
-| -0x04 | 4 | UInt32| Chunk Header Size. Usually 8 and points to magic identifier |
-| -0x08 | 4 | UInt32| Chunk Header Offset |
-| -0x0C | 2 | UInt16| [Chunk File Type](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#chunk-file-type)|
-| -0x0E | 2 | UInt16| [Flags](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#chunk-flags) |
-| -0x10 | 4 | UInt32| Sub chunk count or size of chunk data depending on flag. |
-| -0x14 | 4 | UInt32| Chunk start index or chunk data offset depending on flag. |
-
-After the file chunk table, you need to seek back 2 bytes on the last entry.
-
-Next is the sub chunks which contain the main data.
+That section determines what block the chunk table is in, and how many files to load.
 
 ### Chunk Data
 
@@ -92,6 +74,8 @@ Next is the sub chunks which contain the main data.
 | -0x04 | 4 | UInt32| Sub chunk count or size of chunk data depending on flag. |
 | -0x08 | 4 | UInt32| Chunk start index or chunk data offset depending on flag. |
 
+if data type equals 0x1301, it contains the file hash type and file hash path for the chunk right after it.
+
 The flags value determines which block to index to. 
 
 ### Chunk Flags
@@ -99,13 +83,16 @@ The flags value determines which block to index to.
 | Bit Pos | Bit Length | Description |
 | --- | --- | --- |
 | 8 | 1 | Determines if chunk data is aligned by 16 bytes or not. |
-| 12 | 3 | The index to the [block index list](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#file-table-reference) to read the file data from .dict |
+| 11 | 4 | The index to the [block index list](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#file-table-reference) to read the file data from .dict |
 | 15 | 1 | If chunk has children or not. Uses the size for count, offset for chunk index. |
 
-### Chunk File Type
+
+### Chunk Data Type
 
 | Value | Type |
 | --- | --- |
+| -0x5000 | Script File |
+| -0x1301 | File identifier. Stores a hash of the file type, and a hash of the file path (8 bytes total). |
 | -0x10| Room format that stores bounding box, transformation, and room name hash used to filter scene objects. |
 | -0x20| Texture Bundles (hash list of grouped textures) |
 | -0x21| Models Bundles (hash list of grouped models) |
@@ -127,12 +114,6 @@ The flags value determines which block to index to.
 | -0x7010| Font File |
 | -0x7020| Message File |
 | -0x7100| Skeleton |
-
-### Chunk Data Type
-
-
-| Value | Type |
-| --- | --- |
 | -0x1200| Cutscene NLB|
 | -0xA251| AudioData1|
 | -0xA252| AudioData2|
