@@ -91,7 +91,6 @@ The flags value determines which block to index to.
 
 | Value | Type |
 | --- | --- |
-| -0x5000 | Script File |
 | -0x1301 | File identifier. Stores a hash of the file type, and a hash of the file path (8 bytes total). |
 | -0x10| Room format that stores bounding box, transformation, and room name hash used to filter scene objects. |
 | -0x20| Texture Bundles (hash list of grouped textures) |
@@ -120,6 +119,11 @@ The flags value determines which block to index to.
 | -0xA253| AudioData3|
 | -0xA254| AudioData4|
 | -0xB400| Shader Data|
+
+Same type but found in sub files.
+
+| Value | Type |
+| --- | --- |
 | -0xB501| Texture Header|
 | -0xB502| Texture Data|
 | -0xB001| Model 4x4 Matrix |
