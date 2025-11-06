@@ -21,7 +21,7 @@ At the end is a list of the 2 zero terminated strings used for the file extensio
 ## File Table Reference
 
 This section simply has indices so the file table to know what blocks to read.
-LM2 only has 2 of these, with the first one only being used.
+Metroid fed force has 18 of these, LM3 has over 50 due to being 3 versions per language
 
 This struct is 12 bytes *  File table reference count
 
