@@ -27,7 +27,7 @@ This struct is 12 bytes *  File table reference count
 
 | Type | Description |
 | --- | --- |
-| Uint32 | Hash. Either "standard" or "debug" |
+| Uint32 | Hash. Determines the localization entry such as "english" or if it's for debugging. |
 | Uint16 | File section count. |
 | Uint16 | File count. |
 | Byte[8] or Byte[16] for LM3 | [Block](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#block) indices |
