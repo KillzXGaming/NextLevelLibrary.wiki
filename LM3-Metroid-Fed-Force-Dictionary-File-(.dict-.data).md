@@ -11,7 +11,7 @@
 | -0x08 | 4 | Uint32 | Largest Block Size |
 | -0x0C | 4 | Byte | Block Count |
 | -0x0D | 1 | Byte | [File table reference count](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#file-table-reference). Always 2 |
-| -0x0E | 1 | Byte | External file extension count. Should use .data and .debug. Always 2 |
+| -0x0E | 1 | Byte | External file extension count. May include .efigs or .jp for Metroid Fed Force, typically .data and .debug. |
 | -0x0F | 1 | Byte | Padding |
 | -0x10 | 24 * COUNT |[File Table References](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#file-table-reference) [File table reference count] | [File Table References](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#file-table-reference) |
 | -0x1C0 | 16 * COUNT | [Blocks](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#block) [Block Count] | A [block](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#block) list for getting data. |
