@@ -32,17 +32,6 @@ This struct is 12 bytes *  File table reference count
 | Uint16 | File count. |
 | Byte[8] or Byte[16] for LM3 | [Block](https://github.com/KillzXGaming/NextLevelLibrary/wiki/LM2-Dictionary-File-(.dict-.data)#block) indices |
 
-## File Table Info
-
-This section contains information on the file table. The amount of files inside it, and the block the table is inside.
-There is one for every table reference (standard, debug). Some can have multiple like cutscene files.
-
-This struct is 4 bytes * File table reference count * File table count
-
-| Type | Description |
-| --- | --- |
-| Uint16 | File count inside the table. |
-| Uint16 | Block index where the table is loaded. |
 ## Block 
 
 A block loads data in an optionally compressed zlib block of data.
